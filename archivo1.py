@@ -4,12 +4,12 @@ pantalla = turtle.Screen()
 pantalla.bgcolor("black")
 
 t = turtle.Turtle()
-t.speed(3)
+t.speed(2)
 t.color("red")
 t.fillcolor("red")
 t.begin_fill()
 
-t.left(140)
+t.left(150)
 t.forward(113)
 for _ in range(200):
     t.right(1)
